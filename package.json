@@ -1,0 +1,16 @@
+{
+  "name": "evfilter-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Chunked eth_getLogs filter builder",
+  "bin": {
+    "evfilter": "src/cli.ts"
+  },
+  "author": "Ethan Hayes",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
